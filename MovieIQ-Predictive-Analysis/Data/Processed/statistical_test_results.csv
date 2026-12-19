@@ -1,0 +1,4 @@
+Test,Feature,Observations,Test_Statistic,P_Value,Significance_Level,Effect_Size_Metric,Effect_Size,Statistically_Significant,Decision
+Welch's T-Test,Popularity,2000,2.0616702513558818,0.039682444907920326,0.05,Cohen's d,0.11698311851927307,True,Reject H0
+Chi-Square Test,Genre,2000,1.7730811979406715,0.9945690204257113,0.05,Cramer's V,0.029774831636305447,False,Fail to Reject H0
+Chi-Square Sensitivity Test,Genre (Excluding Unknown),1819,1.735623765256192,0.9880720935327683,0.05,Cramer's V,0.03088954025600176,False,Fail to Reject H0
