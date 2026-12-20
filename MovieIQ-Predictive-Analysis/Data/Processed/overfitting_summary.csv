@@ -1,0 +1,6 @@
+,Metric,Score,Percentage
+0,Mean Training Balanced Accuracy,1.0,100.0
+1,Mean Validation Balanced Accuracy,0.5017923130697226,50.17923130697226
+2,Generalization Gap,0.4982076869302774,49.82076869302774
+3,Held-out Test Balanced Accuracy,0.5049455188774074,50.494551887740734
+4,Mean Validation ROC-AUC,0.4651021836730148,46.51021836730148
