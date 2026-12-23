@@ -1,0 +1,90 @@
+{
+    "project_name": "MovieIQ",
+    "model_name": "Random Forest Classifier",
+    "model_file": "random_forest_pipeline.joblib",
+    "model_selection": "GridSearchCV with stratified 5-fold CV",
+    "optimization_metric": "balanced_accuracy",
+    "target_variable": "success",
+    "success_definition": "revenue > budget",
+    "class_labels": {
+        "0": "Unsuccessful",
+        "1": "Successful"
+    },
+    "feature_columns": [
+        "budget",
+        "popularity",
+        "runtime",
+        "vote_average",
+        "genre"
+    ],
+    "numerical_features": [
+        "budget",
+        "popularity",
+        "runtime",
+        "vote_average"
+    ],
+    "categorical_features": [
+        "genre"
+    ],
+    "genre_categories": [
+        "Action",
+        "Adventure",
+        "Animation",
+        "Comedy",
+        "Drama",
+        "Horror",
+        "Romance",
+        "Science Fiction",
+        "Thriller",
+        "Unknown"
+    ],
+    "dataset_summary": {
+        "total_movies": 2000,
+        "training_movies": 1600,
+        "testing_movies": 400,
+        "successful_movies": 1614,
+        "unsuccessful_movies": 386
+    },
+    "random_state": 42,
+    "best_hyperparameters": {
+        "classifier__class_weight": null,
+        "classifier__max_depth": null,
+        "classifier__min_samples_leaf": 1,
+        "classifier__min_samples_split": 2,
+        "classifier__n_estimators": 100
+    },
+    "test_metrics": {
+        "Accuracy": 0.8075,
+        "Precision": 0.8090452261306532,
+        "Recall": 0.9969040247678018,
+        "F1_Score": 0.8932038834951457,
+        "Balanced_Accuracy": 0.5049455188774074,
+        "Macro_F1": 0.4592601695956741,
+        "ROC_AUC": 0.5608741104097141
+    },
+    "cross_validation": {
+        "folds": 5,
+        "configurations": 48,
+        "total_cv_fits": 240,
+        "best_balanced_accuracy": 0.5017923130697226,
+        "training_balanced_accuracy": 1.0,
+        "generalization_gap": 0.4982076869302774
+    },
+    "software_versions": {
+        "python": "3.12.15",
+        "scikit_learn": "1.10.0",
+        "pandas": "3.1.2",
+        "numpy": "2.5.5",
+        "joblib": "1.6.0"
+    },
+    "limitations": [
+        "Weak predictive relationships in available features.",
+        "Substantial class imbalance.",
+        "Poor unsuccessful movie detection.",
+        "Substantial overfitting.",
+        "Hyperparameter tuning produced no improvement.",
+        "Probability estimates are not calibrated.",
+        "Popularity and vote average may be unavailable before release.",
+        "Model intended for educational demonstration."
+    ]
+}
