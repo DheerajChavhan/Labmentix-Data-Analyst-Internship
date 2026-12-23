@@ -1,0 +1,74 @@
+Test_ID,Test_Case,Status
+T01,File exists: MovieIQ.py,PASS
+T02,File exists: .streamlit/config.toml,PASS
+T03,File exists: Data/Raw/movies.csv,PASS
+T04,File exists: Data/Processed/movies_cleaned.csv,PASS
+T05,File exists: Data/Processed/movies_genre.csv,PASS
+T06,File exists: Data/Processed/statistical_test_results.csv,PASS
+T07,File exists: Data/Processed/genre_observed_frequencies.csv,PASS
+T08,File exists: Data/Processed/genre_expected_frequencies.csv,PASS
+T09,File exists: Data/Processed/model_performance_comparison.csv,PASS
+T10,File exists: Data/Processed/model_predictions.csv,PASS
+T11,File exists: Data/Processed/classification_report.csv,PASS
+T12,File exists: Data/Processed/feature_importance_original.csv,PASS
+T13,File exists: Data/Processed/feature_importance_transformed.csv,PASS
+T14,File exists: Data/Processed/feature_eda_comparison.csv,PASS
+T15,File exists: Data/Processed/hyperparameter_tuning_results.csv,PASS
+T16,File exists: Data/Processed/overfitting_summary.csv,PASS
+T17,File exists: Data/Processed/misclassified_movies.csv,PASS
+T18,File exists: Data/Processed/classification_error_rates.csv,PASS
+T19,File exists: Data/Processed/minority_class_performance.csv,PASS
+T20,File exists: Models/random_forest_pipeline.joblib,PASS
+T21,File exists: Models/model_metadata.json,PASS
+T22,File exists: Notebooks/01_Data_Preparation.ipynb,PASS
+T23,File exists: Notebooks/02_Exploratory_Data_Analysis.ipynb,PASS
+T24,File exists: Notebooks/03_Statistical_Hypothesis_Testing.ipynb,PASS
+T25,File exists: Notebooks/04_Predictive_Modeling.ipynb,PASS
+T26,Chart available: budget_vs_revenue.png,PASS
+T27,Chart available: genre_distribution.png,PASS
+T28,Chart available: genre_success_rate.png,PASS
+T29,Chart available: popularity_vs_success.png,PASS
+T30,Chart available: runtime_vs_success.png,PASS
+T31,Chart available: vote_average_vs_success.png,PASS
+T32,Chart available: correlation_heatmap.png,PASS
+T33,Chart available: statistical_test_results.png,PASS
+T34,Chart available: model_performance_comparison.png,PASS
+T35,Chart available: roc_curve.png,PASS
+T36,Chart available: confusion_matrix_comparison.png,PASS
+T37,Chart available: feature_importance.png,PASS
+T38,Chart available: hyperparameter_tuning_analysis.png,PASS
+T39,Clean dataset contains 2000 movies,PASS
+T40,Genre dataset contains 2000 records,PASS
+T41,No missing values in cleaned dataset,PASS
+T42,No duplicate cleaned records,PASS
+T43,All budgets are positive,PASS
+T44,All revenues are positive,PASS
+T45,Success target contains binary labels,PASS
+T46,Success definition is correct,PASS
+T47,Successful movie count equals 1614,PASS
+T48,Unsuccessful movie count equals 386,PASS
+T49,Ten genre categories are available,PASS
+T50,Romance filter returns 220 movies,PASS
+T51,Action filter returns 192 movies,PASS
+T52,Unknown filter returns 181 movies,PASS
+T53,Minimum rating 10 returns empty dataset,PASS
+T54,Overall success rate equals 80.70%,PASS
+T55,Three statistical test results available,PASS
+T56,Exactly one test is nominally significant,PASS
+T57,All p-values are between zero and one,PASS
+T58,Model accepts five original features,PASS
+T59,Revenue excluded from model features,PASS
+T60,Title excluded from model features,PASS
+T61,Target excluded from model features,PASS
+T62,Model classes are zero and one,PASS
+T63,Testing dataset contains 400 predictions,PASS
+T64,Saved model accuracy equals 80.75%,PASS
+T65,Saved model balanced accuracy is correct,PASS
+T66,Feature importance sums to one,PASS
+T67,Sample movie predicts Successful,PASS
+T68,Sample success probability equals 73%,PASS
+T69,Sample failure probability equals 27%,PASS
+T70,Prediction probabilities sum to one,PASS
+T71,Saved test predictions are reproducible,PASS
+T72,Saved test probabilities are reproducible,PASS
+T73,MovieIQ.py has valid Python syntax,PASS
