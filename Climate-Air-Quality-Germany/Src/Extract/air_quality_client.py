@@ -2,7 +2,6 @@ import requests
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
-
 def create_air_quality_session():
 
     retry_strategy = Retry(
