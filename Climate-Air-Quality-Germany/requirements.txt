@@ -1,4 +1,3 @@
-
 pandas
 numpy
 requests
@@ -10,3 +9,7 @@ pytest
 plotly
 streamlit
 prefect
+matplotlib
+seaborn
+notebook
+ipykernel
